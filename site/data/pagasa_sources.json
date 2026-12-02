@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "run_id": "20261128",
-    "effective_date": "2026-11-28",
-    "requested_end_date": "2026-12-02",
+    "run_id": "20261129",
+    "effective_date": "2026-11-29",
+    "requested_end_date": "2026-12-03",
     "main_window": 30,
     "note": "Public dashboard data. Missing values and NASA POWER -999/-9999 placeholders are excluded from calculations. Production share uses PSA 2025 Coconut (w/ husk)."
   },
@@ -38,9 +38,9 @@
     {
       "published_date": "",
       "title": "Dry Spell / Drought Assessment",
-      "url": "https://pubfiles.pagasa.dost.gov.ph/pagasaweb/files/climate/dryspelldrought/Drought and Dry Spell Assessment.pdf",
-      "english_core_text": "METEOROLOGICAL DRY CONDITIONS/ DRY SPELLS/DROUGHT OUTLOOKS Based on rainfall observation as of 01 November 2026 and the latest 6-month rainfall forecast NOVEMBER 2026 – APRIL 2027 OVER DIFFERENT PROVINCES As of Oct 2026 (ACTUAL) Issuance: 2026-11-03 AREA DRY CONDITION DRY SPELL DROUGHT LUZON 8 2 2 Abra, Batanes, Cagayan, Isabela, Kalinga, Marinduque, Oriental Mindoro, Quezon Masbate, Sorsogon Albay, Catanduanes VISAYAS 2 5 3 Aklan, Iloilo Biliran, Capiz, Negros Occidental, Northern Samar, Southern Leyte Negros Oriental, Samar (Western Samar), Siquijor MINDANAO 0 4 0 None Agusan del Norte, Dinagat Islands, Sarangani, Surigao del Norte None TOTAL 10 11 5 OUTLOOK OVER DIFFERENT PROVINCES by end of Nov 2026 Issuance: 2026-11-03 AREA DRY CONDITION DRY SPELL DROUGHT LUZON 12 22 2 Aurora, Bulacan",
-      "中文核心观点": "文件提到 03 个省/区域涉及 DROUGHT，需核对是否落在椰子主产区。；官方文件涉及 dry condition / dry spell / drought，请优先核对省份名单与椰子产区重合度。；文件包含未来气候展望，可与本看板未来7/16天预测一起判断是否缓解。"
+      "url": "https://pubfiles.pagasa.dost.gov.ph/pagasaweb/files/climate/dryspelldrought/Drought and Dry Spell Assessment_asof_Dec01.pdf",
+      "english_core_text": "METEOROLOGICAL DRY CONDITIONS/ DRY SPELLS/DROUGHT OUTLOOKS Based on rainfall observation as of 30 November 2026 and the latest 6-month rainfall forecast DECEMBER 2026 – MAY 2027 OVER DIFFERENT PROVINCES As of Nov 2026 (ACTUAL) Issuance: 2026-12-01 AREA DRY CONDITION DRY SPELL DROUGHT LUZON 16 15 0 Apayao, Aurora, Batangas, Bulacan, Cavite, Ifugao, Palawan (Kalayaan), Laguna, Metropolitan Manila, Nueva Ecija, Nueva Vizcaya, Occidental Mindoro, Pampanga, Pangasinan, Quirino, Tarlac Abra, Bataan, Batanes, Benguet, Cagayan, Ilocos Norte, Ilocos Sur, Isabela, Kalinga, La Union, Marinduque, Masbate, Mountain Province, Oriental Mindoro, Zambales None VISAYAS 1 4 5 Eastern Samar Aklan, Biliran, Iloilo, Southern Leyte Capiz, Negros Occidental, Negros Oriental, Samar (Western Samar), Siquijor MINDAN",
+      "中文核心观点": "文件提到 01 个省/区域涉及 DROUGHT，需核对是否落在椰子主产区。；官方文件涉及 dry condition / dry spell / drought，请优先核对省份名单与椰子产区重合度。；文件包含未来气候展望，可与本看板未来7/16天预测一起判断是否缓解。"
     }
   ]
 }
