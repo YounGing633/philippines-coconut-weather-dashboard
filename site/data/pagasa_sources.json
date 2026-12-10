@@ -1,12 +1,19 @@
 {
   "metadata": {
-    "run_id": "20261206",
-    "effective_date": "2026-12-06",
-    "requested_end_date": "2026-12-09",
+    "run_id": "20261207",
+    "effective_date": "2026-12-07",
+    "requested_end_date": "2026-12-10",
     "main_window": 30,
     "note": "Public dashboard data. Missing values and NASA POWER -999/-9999 placeholders are excluded from calculations. Production share uses PSA 2025 Coconut (w/ husk)."
   },
   "official": [
+    {
+      "published_date": "2026-12-05",
+      "title": "Simplified Version",
+      "url": "https://pubfiles.pagasa.dost.gov.ph/pagasaweb/files/climate/monthlyclimateassessment/12052026_MCAO_EN_Advisory_7.pdf",
+      "english_core_text": "7 CLIMPS-09 rev.0/15-08-2023 El Niño increases the likelihood of below- normal rainfall, which may lead to adverse impacts, including dry spells and droughts in some areas of the country. In addition, five (5) provinces experienced meteorological drought, twenty-one (21) provinces were under dry spell, and seventeen (17) provinces experienced dry conditions. (02) 8284-0800 local 4920 and 4921 ENSO ADVISORY El Niño Advisory no. (02) 8284-0800 local 4920 and 4921 CLIMPS-09 rev.0/15-08-2023 ENSO ADVISORY El Niño Advisory no.",
+      "中文核心观点": "官方文件涉及 dry condition / dry spell / drought，请优先核对省份名单与椰子产区重合度。；文件包含未来气候展望，可与本看板未来7/16天预测一起判断是否缓解。；文件涉及 ENSO / El Niño 背景，可能提高未来阶段性偏干概率。"
+    },
     {
       "published_date": "2026-12-01",
       "title": "Simplified",
@@ -22,18 +29,11 @@
       "中文核心观点": "出现 below normal rainfall 表述，说明部分地区降雨低于常年，需要关注是否连续化。；官方文件涉及 dry condition / dry spell / drought，请优先核对省份名单与椰子产区重合度。；文件包含未来气候展望，可与本看板未来7/16天预测一起判断是否缓解。；文件涉及 ENSO / El Niño 背景，可能提高未来阶段性偏干概率。"
     },
     {
-      "published_date": "2026-11-05",
-      "title": "Simplified Version",
-      "url": "https://pubfiles.pagasa.dost.gov.ph/pagasaweb/files/climate/monthlyclimateassessment/11052026_MCAO_EN_Advisory_6.pdf",
-      "english_core_text": "6 CLIMPS-09 rev.0/15-08-2023 El Niño increases the likelihood of below- normal rainfall, which may lead to adverse impacts, including dry spells and droughts in some areas of the country. 120% to 160% than normal In addition, five (5) provinces experienced meteorological drought; eleven (11) provinces were under dry spell; and ten (10) provinces experienced dry conditions. Forecast models predict that El Niño will continue until the first half of 2027 and may reach its peak by the end of 2026. (02) 8284-0800 local 4920 and 4921 ENSO ADVISORY El Niño Advisory no.",
-      "中文核心观点": "官方文件涉及 dry condition / dry spell / drought，请优先核对省份名单与椰子产区重合度。；文件包含未来气候展望，可与本看板未来7/16天预测一起判断是否缓解。；文件涉及 ENSO / El Niño 背景，可能提高未来阶段性偏干概率。"
-    },
-    {
       "published_date": "",
       "title": "Monthly Climate Assessment and Outlook",
-      "url": "https://pubfiles.pagasa.dost.gov.ph/pagasaweb/files/climate/monthlyclimateassessment/ENSO_Advisory6_OS.pdf",
-      "english_core_text": "El Niño increases the likelihood of below-normal rainfall, which may lead to adverse impacts, including dry spells and droughts in some areas of the country. The rainfall assessment for the month showed that most areas of Luzon experienced below to way below normal rainfall conditions. The ranges of forecast temperature are as follows: 13.0 – 27.2°C in the mountainous areas of Luzon, 21.5 – 36.1°C for Metro Manila, 19.0 – 37.2°C across the rest of Luzon, 20.3 – 36.7°C in Visayas, 14.7 – 34.7°C in the mountainous areas of Mindanao, and 20.2 – 38.0°C across the rest of Mindanao. In Mindanao, most provinces experienced near to above normal rainfall except in Saranggani, Agusan del Norte, Surigao del Norte, and Dinagat Islands that observed below normal rainfall conditions.",
-      "中文核心观点": "出现 way below normal rainfall 表述，说明部分地区降雨显著低于常年，是Drought/Dry spell判断中的强信号。；官方文件涉及 dry condition / dry spell / drought，请优先核对省份名单与椰子产区重合度。；文件包含未来气候展望，可与本看板未来7/16天预测一起判断是否缓解。；文件涉及 ENSO / El Niño 背景，可能提高未来阶段性偏干概率。"
+      "url": "https://pubfiles.pagasa.dost.gov.ph/pagasaweb/files/climate/monthlyclimateassessment/ENSO_Advi7.pdf",
+      "english_core_text": "El Niño increases the likelihood of below-normal rainfall, which may lead to adverse impacts, including dry spells and droughts in some areas of the country. In addition, the rainfall assessment indicates five (5) provinces experienced meteorological drought, twenty-one (21) provinces were under dry spell, and seventeen (17) provinces experienced dry conditions. The ranges of forecast temperature are as follows: 10.9 – 27.4°C in the mountainous areas of Luzon, 19.3 – 36.1°C for Metro Manila, 13.9 – 36.9°C over the rest of Luzon, 20.5 – 35.8°C in Visayas, 14.9 – 34.2°C in the mountainous areas of Mindanao, and 20.7 – 38.7°C across the rest of Mindanao. The observed temperature ranges were as follows: mountainous areas of Luzon (7.0 – 27.0°C); Metro Manila (20.6 – 35.0°C); rest of Luzon (19.0 – 36.9°C); Visayas (21.0 – 35.6°C); mountainous areas of Mindanao (18.0 – 33.8°C); rest of Mindanao (21.5 – 35.9°C).",
+      "中文核心观点": "官方文件涉及 dry condition / dry spell / drought，请优先核对省份名单与椰子产区重合度。；文件包含未来气候展望，可与本看板未来7/16天预测一起判断是否缓解。；文件涉及 ENSO / El Niño 背景，可能提高未来阶段性偏干概率。"
     },
     {
       "published_date": "",
